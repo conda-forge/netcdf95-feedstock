@@ -1,5 +1,5 @@
 context:
-  version: "0.16"
+  version: "0.17"
 
 package:
   name: netcdf95
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/lguez/NetCDF95/archive/refs/tags/v${{ version }}.zip
-  sha256: 409f6b124ff67bf265cc250db64e59bf185ce80abf1ec1cb48b2397a319c223c
+  sha256: b5034f0533a3dd81bd60f8cd3c8ad5ccbcbf9484c7944e681ac458b376f682eb
 
 build:
   skip:
